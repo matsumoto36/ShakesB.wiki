@@ -1,2 +1,2 @@
 # 用語集
-* Unlimited Drink Holder
+* Unlimited Drink Holder　(UDH)
